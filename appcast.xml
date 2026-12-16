@@ -3,6 +3,20 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2245</title>
+      <pubDate>Wed, 16 Dec 2026 17:34:23 -0600</pubDate>
+      <sparkle:version>2576</sparkle:version>
+      <sparkle:shortVersionString>0.6.2245</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>In Dark, the Actions column takes the window frame's own look, and its buttons match the toolbar's.</li>
+<li>A media cover changing redraws only its own pocket, not the whole desk.</li>
+<li>A note's glass redraws only its own pocket.</li>
+<li>A pasted pipe size reads its fraction.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2245/DeskPockets-0.6.2245.dmg" length="52928738" type="application/octet-stream" sparkle:edSignature="BvjyrC80o+yCNA7YizIeftsnr+/CJhf1SJYd3ovAAZCFLYtWmdXyXK4fkG095IeqJA0Llw1IO+eVUjNajF6tDw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2244</title>
       <pubDate>Wed, 16 Dec 2026 16:45:35 -0600</pubDate>
       <sparkle:version>2575</sparkle:version>
