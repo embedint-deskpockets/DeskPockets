@@ -19,53 +19,5 @@
 </ul>]]></description>
       <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2240/DeskPockets-0.6.2240.dmg" length="52821365" type="application/octet-stream" sparkle:edSignature="fuyObhBwN/SJXXsRtI9z4XI7VmpbxmvrvlDLmHoJR1v9d/5q757EzN3A4GHJMDdUhprlU+PfIJ4f7HpmJ1hdDA=="/>
     </item>
-    <item>
-      <title>Version 0.6.2234</title>
-      <pubDate>Wed, 16 Dec 2026 09:05:44 -0600</pubDate>
-      <sparkle:version>2565</sparkle:version>
-      <sparkle:shortVersionString>0.6.2234</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The first public beta of DeskPockets. It now keeps itself up to date: it checks for a new version once a day and asks before installing it.</p>
-<ul>
-<li>Check for Updates… is in the DeskPockets menu, in Settings &gt; General &gt; Updates, and in About DeskPockets.</li>
-<li>About DeskPockets links to this page on GitHub, and its Acknowledgements credit Sparkle, which does the updating.</li>
-<li>Removing an account from its last pocket says how many unsent letters and flag reminders it keeps, and keeps them.</li>
-<li>With Dark messages on, writing on a light pocket colour stays dark and readable.</li>
-<li>An action button's Unpin step now unpins a thread whose Topic is pinned.</li>
-<li>Adding, removing, tagging, and opening files does less work, so the desk stays quick.</li>
-<li>Renaming a colour scheme saves once, however many pockets wear it.</li>
-<li>A rule that asks for pinned threads now matches the pins the list shows.</li>
-<li>Removing an account another pocket still reads says its saved password or sign-in is kept.</li>
-<li>Keep as Mailing List now says exactly what it kept.</li>
-<li>Pinning and marking threads does less work.</li>
-<li>Taking a mail task out of PocketPlanner keeps its subtasks in place and clears the message's flag, so the task stays gone.</li>
-<li>A flag's day now rings as a reminder on its PocketPlanner task straight away, and clearing the flag cancels that reminder.</li>
-<li>The desk redraws only the pockets a file action, drag, key, list arrow, icon menu, sideways scroll, column drag, or change of active pocket touches, so it stays quicker on a full desk.</li>
-<li>Removing a message's task from PocketPlanner takes its reminder away too.</li>
-<li>When removing a message's task from PocketPlanner will also clear the message's flag, the question says so.</li>
-<li>Junk in the unread popup on a letter a pocket shows moves it the pocket's own way: it leaves the list, and Undo brings it back.</li>
-<li>With several pinned drafts chosen in the Drafts tab, the pin choice offers Unpin and unpins them together.</li>
-<li>In the Drafts and Sent tabs, putting a reply in a Topic puts its whole conversation there, and the menu ticks the Topic it's in. Before, the Topic was lost after a reload.</li>
-<li>Mute Thread on a reply draft in Drafts, or on a later letter in Sent, mutes its whole conversation.</li>
-<li>Pinning, tagging, or adding a note to a thread no longer walks every letter, so the list answers faster.</li>
-<li>Dragging a name tag or icons on the desk repaints only what moved, not the whole desk.</li>
-<li>In Drafts, Pin or Unpin on one draft of a conversation lights or clears every draft of that conversation, and of its Topic.</li>
-<li>Marking a letter read or unread no longer walks every row, so the list answers faster.</li>
-<li>In Drafts, the Preview's pin on a draft pins or unpins its whole conversation, and the row moves in or out of Pinned at once.</li>
-<li>Opening or shutting a list pocket's disclosure triangle redraws only that pocket, not the whole desk.</li>
-<li>Marking a letter read or unread recounts only the tabs it can change, so it answers faster, and a VIP, an invite, or an Urgent mark now updates its own tab count at once.</li>
-<li>Holding down a shelf's plus, a lock, or a heading redraws only that control while held, not the whole desk.</li>
-<li>A search left open no longer lays the desk out twice at every check when it finds nothing new.</li>
-<li>The mail ticker refreshes faster: it looks only at the newest letters it can show instead of every unread one.</li>
-<li>The first letter in Pinned holds its words at the same height as the letters below it again.</li>
-<li>A search left open no longer lays out the desk at every idle check, and files found by what they contain no longer drop out of the pocket between checks.</li>
-<li>Marking a letter read updates the mail ticker faster.</li>
-<li>Pinning a letter in Sent pins its whole conversation.</li>
-<li>A pin on a draft in Drafts or a letter in Sent now reaches Gmail and Outlook, and their unpins come back.</li>
-<li>Marking a letter read or unread by hand updates the mail ticker faster.</li>
-<li>A notice card (a refused drop, a self-sorting pocket, or a shortcut card) shows and goes without redrawing the whole desk.</li>
-</ul>]]></description>
-      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2234/DeskPockets-0.6.2234.dmg" length="52800955" type="application/octet-stream" sparkle:edSignature="IHLznl7BpW9FVpM17WIbvdY6UyJA4cZcvUsEFKXDTlZ+dWdRR2Kh36+xA2Lpto5Vw8AnIl5jm5BhSGrM/8EWDQ=="/>
-    </item>
   </channel>
 </rss>
