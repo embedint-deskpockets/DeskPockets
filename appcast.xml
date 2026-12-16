@@ -3,6 +3,24 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2244</title>
+      <pubDate>Wed, 16 Dec 2026 16:45:35 -0600</pubDate>
+      <sparkle:version>2575</sparkle:version>
+      <sparkle:shortVersionString>0.6.2244</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>The Actions button looks set while its column is open, and writes white while lit.</li>
+<li>Every Actions button in the column wears the glass plate.</li>
+<li>Return in the Actions glyph picker keeps the button's glyph when nothing is picked.</li>
+<li>A Topic given in another pocket now reaches a conversation that was hidden behind a draft.</li>
+<li>Clicking a banner or a row opens what you clicked last, even while an earlier banner is still loading.</li>
+<li>Copy in PocketSolve takes the whole number in every region, and money answers copy.</li>
+<li>Every pipe table cell copies: a DN as &quot;DN 15&quot;, and a size with its inch mark.</li>
+<li>The desk keeps its tooltips, and selecting on the desk and showing found files repaint less.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2244/DeskPockets-0.6.2244.dmg" length="52920135" type="application/octet-stream" sparkle:edSignature="S6jOU6uBBiZ3dINjrad9e2iM6+PKXth0SW9L01jeKOsHF040NoYeWEof7bk3H2jLoEDXQNw52fx7R/kGo78KDQ=="/>
+    </item>
+    <item>
       <title>Version 0.6.2242</title>
       <pubDate>Wed, 16 Dec 2026 15:49:55 -0600</pubDate>
       <sparkle:version>2573</sparkle:version>
