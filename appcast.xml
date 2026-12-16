@@ -3,6 +3,25 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2242</title>
+      <pubDate>Wed, 16 Dec 2026 15:49:55 -0600</pubDate>
+      <sparkle:version>2573</sparkle:version>
+      <sparkle:shortVersionString>0.6.2242</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>In an Actions button, a Colour step set to No Colour now takes the colour off the message and its conversation.</li>
+<li>A new Actions step, Clear all tags, takes every tag off the message and its conversation in one go.</li>
+<li>Marking mail read is quicker in big mailboxes.</li>
+<li>Reopening a launcher pocket leaves the desk down, and Mopen is known by its new app id.</li>
+<li>Folder pocket and PocketPost filter tabs show their picked and hovered tab in the pocket's colour, not grey.</li>
+<li>An unpicked coloured filter tab in PocketPost writes its name in its colour, so it is easy to pick out.</li>
+<li>The Actions button sits on top of the Actions column like a tab, with the other buttons to its left, and every Actions button holds its whole name.</li>
+<li>The Actions glyph picker is a rectangular grid you can search.</li>
+<li>A new letter is in PocketPost's list before any banner, badge, ticker, or count tells you about it.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2242/DeskPockets-0.6.2242.dmg" length="52913109" type="application/octet-stream" sparkle:edSignature="FW3WTQ8X8FJ2BRQMGu81ze6sh1Vq7mhBot2usa3abHXrlvE3yadTqaGj8FZC9G30LzxE8MQ8gtcQVfBFrnuMBw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2240</title>
       <pubDate>Wed, 16 Dec 2026 11:27:15 -0600</pubDate>
       <sparkle:version>2571</sparkle:version>
