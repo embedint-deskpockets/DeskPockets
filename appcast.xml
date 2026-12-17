@@ -3,6 +3,27 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2262</title>
+      <pubDate>Thu, 17 Dec 2026 08:17:25 -0600</pubDate>
+      <sparkle:version>2593</sparkle:version>
+      <sparkle:shortVersionString>0.6.2262</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>New Meeting Invite in the composer sends a meeting through your signed-in account as a calendar invite.</li>
+<li>Our own meetings calendar, with month, week, and day views.</li>
+<li>The Invites filter shows a month calendar on top and the invite cards below, with coloured answer marks.</li>
+<li>Your own meeting opens in the composer, anyone else's in the invite preview.</li>
+<li>The Invites calendar follows the newest mail, keeps meetings at their time on a clock-change day, and moves today at midnight.</li>
+<li>Drag an action button to rearrange the Actions column, and Add Divider puts a thin line between buttons.</li>
+<li>The Actions column slides narrow and wide when names go off and on, and its + and names button sit in a foot bar.</li>
+<li>After Undo a message keeps its own colour and tags.</li>
+<li>Edit... can rename a button whose steps all come from a newer build.</li>
+<li>Ending a find in a popped-out window ends it there, and finds look up less.</li>
+<li>PocketSolve's number boxes follow Show Thousands Separators and read in every region.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2262/DeskPockets-0.6.2262.dmg" length="53359985" type="application/octet-stream" sparkle:edSignature="rYLzIJFBe38xkJHDdt4qIt90fpPc9v7TsmE4Yj6+KBUt+FoQkx3PBbB0M9H5JZasTNzv2kU9zc49T/Y0B7dhAg=="/>
+    </item>
+    <item>
       <title>Version 0.6.2254</title>
       <pubDate>Wed, 16 Dec 2026 19:29:45 -0600</pubDate>
       <sparkle:version>2585</sparkle:version>
