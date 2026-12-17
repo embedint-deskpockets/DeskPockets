@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2246</title>
+      <pubDate>Wed, 16 Dec 2026 18:10:35 -0600</pubDate>
+      <sparkle:version>2577</sparkle:version>
+      <sparkle:shortVersionString>0.6.2246</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>PocketSolve's own Copy with Units pastes back in: a DN size and money.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2246/DeskPockets-0.6.2246.dmg" length="52934879" type="application/octet-stream" sparkle:edSignature="+2Dl+yFNWlnwnNJvRS1UoP5mzgUDhLbZchc1NuCjFHEgeh002VPbjfSW4AQooSJcTCMV/41cN04WjF9WcqTAAw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2245</title>
       <pubDate>Wed, 16 Dec 2026 17:34:23 -0600</pubDate>
       <sparkle:version>2576</sparkle:version>
