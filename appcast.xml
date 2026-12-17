@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2249</title>
+      <pubDate>Wed, 16 Dec 2026 18:40:13 -0600</pubDate>
+      <sparkle:version>2580</sparkle:version>
+      <sparkle:shortVersionString>0.6.2249</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>In Dark, the Actions column ground takes the window frame's blue.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2249/DeskPockets-0.6.2249.dmg" length="52936343" type="application/octet-stream" sparkle:edSignature="/I+8quNeEUJk22zdAbPxVxawasa+ttWz8j/BkmnFo5ctqPEiygXZongN/CdFWG/u2RhTNJZk1p3IPwVOjSoyCA=="/>
+    </item>
+    <item>
       <title>Version 0.6.2248</title>
       <pubDate>Wed, 16 Dec 2026 18:26:35 -0600</pubDate>
       <sparkle:version>2579</sparkle:version>
