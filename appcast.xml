@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2248</title>
+      <pubDate>Wed, 16 Dec 2026 18:26:35 -0600</pubDate>
+      <sparkle:version>2579</sparkle:version>
+      <sparkle:shortVersionString>0.6.2248</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>A picture arriving repaints a popped-out pocket window too, not only the desk.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2248/DeskPockets-0.6.2248.dmg" length="52935441" type="application/octet-stream" sparkle:edSignature="TrQyIdGRBOJ+NvXWG3S76bvVZeHQBUknGWMTUMgP6CkqwamQ9ROH8Ugl8cNK6RUuegLSHI8RGWIE9+y+NivLAw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2247</title>
       <pubDate>Wed, 16 Dec 2026 18:19:37 -0600</pubDate>
       <sparkle:version>2578</sparkle:version>
