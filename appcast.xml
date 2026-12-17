@@ -3,6 +3,19 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2264</title>
+      <pubDate>Thu, 17 Dec 2026 09:16:39 -0600</pubDate>
+      <sparkle:version>2595</sparkle:version>
+      <sparkle:shortVersionString>0.6.2264</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>In the Invites calendar, Only This Event on a repeating meeting now changes the day you clicked.</li>
+<li>New Meeting Invite picks its time on our own calendar, inside the composer.</li>
+<li>Meetings you created open in the composer for changes.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2264/DeskPockets-0.6.2264.dmg" length="53375596" type="application/octet-stream" sparkle:edSignature="P1Ro4fRPrJ0ovkA7r3nJytRdZM9kqZrFDJpXbDTbh29v1eQkCWMTZL0TBptttoHylaPkms1OxWprDoRHOp/SAQ=="/>
+    </item>
+    <item>
       <title>Version 0.6.2263</title>
       <pubDate>Thu, 17 Dec 2026 08:45:55 -0600</pubDate>
       <sparkle:version>2594</sparkle:version>
