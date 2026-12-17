@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2247</title>
+      <pubDate>Wed, 16 Dec 2026 18:19:37 -0600</pubDate>
+      <sparkle:version>2578</sparkle:version>
+      <sparkle:shortVersionString>0.6.2247</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>The reply bar is one glass capsule again, with bare buttons and no pill around each.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2247/DeskPockets-0.6.2247.dmg" length="52936599" type="application/octet-stream" sparkle:edSignature="woqC0OJedx1jh+QgvH2wIlOtn0nY8I7AhsmRs6/qLlkhTlujgEATOuTN+44l1Hm/ZHXkJCVqGgt2UolOiLT4CQ=="/>
+    </item>
+    <item>
       <title>Version 0.6.2246</title>
       <pubDate>Wed, 16 Dec 2026 18:10:35 -0600</pubDate>
       <sparkle:version>2577</sparkle:version>
