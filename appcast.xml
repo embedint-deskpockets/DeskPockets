@@ -3,6 +3,18 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2253</title>
+      <pubDate>Wed, 16 Dec 2026 19:21:57 -0600</pubDate>
+      <sparkle:version>2584</sparkle:version>
+      <sparkle:shortVersionString>0.6.2253</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>A button at the foot of the Actions column flips the action buttons between names and glyphs only.</li>
+<li>PocketSolve's numbers follow a change of region while the app runs.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2253/DeskPockets-0.6.2253.dmg" length="52954219" type="application/octet-stream" sparkle:edSignature="U4u9UYmdSOKajJ2glXEmtAp1wlvq4SDSDXmiorUos6fFlrR9pkPYUfjvKEut4onhlVmqlUDXX7M6FJ0Tj4mKDw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2249</title>
       <pubDate>Wed, 16 Dec 2026 18:40:13 -0600</pubDate>
       <sparkle:version>2580</sparkle:version>
