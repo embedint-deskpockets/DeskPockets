@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2263</title>
+      <pubDate>Thu, 17 Dec 2026 08:45:55 -0600</pubDate>
+      <sparkle:version>2594</sparkle:version>
+      <sparkle:shortVersionString>0.6.2263</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>In the Invites calendar, the first of the next month now draws as outside the month.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2263/DeskPockets-0.6.2263.dmg" length="53360702" type="application/octet-stream" sparkle:edSignature="5VhEgTaDzNBR8hRPcMslGfyTaWEehlJ6FbCH9aMAzKOOcfxviUVyFQo/1ps+Jb6tHWO4z6xulzckkTH+72tlCA=="/>
+    </item>
+    <item>
       <title>Version 0.6.2262</title>
       <pubDate>Thu, 17 Dec 2026 08:17:25 -0600</pubDate>
       <sparkle:version>2593</sparkle:version>
