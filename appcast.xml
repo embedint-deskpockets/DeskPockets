@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2254</title>
+      <pubDate>Wed, 16 Dec 2026 19:29:45 -0600</pubDate>
+      <sparkle:version>2585</sparkle:version>
+      <sparkle:shortVersionString>0.6.2254</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>New Folder, New Text File, and New File in a popped-out window ask the name, like on the desk.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2254/DeskPockets-0.6.2254.dmg" length="52953621" type="application/octet-stream" sparkle:edSignature="iswXzm7UhGzHtVlZpSX1nZNa3l5mXs/0NSMYgVhQEZ1spWPVJrqDQx3Rz0EtQpsVN7wg6nGv+YDHXDSLNdYrAA=="/>
+    </item>
+    <item>
       <title>Version 0.6.2253</title>
       <pubDate>Wed, 16 Dec 2026 19:21:57 -0600</pubDate>
       <sparkle:version>2584</sparkle:version>
