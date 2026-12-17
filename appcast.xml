@@ -3,6 +3,32 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2266</title>
+      <pubDate>Thu, 17 Dec 2026 12:15:24 -0600</pubDate>
+      <sparkle:version>2597</sparkle:version>
+      <sparkle:shortVersionString>0.6.2266</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>The mouse's back and forward buttons step through portals, folders, and the slideshow again.</li>
+<li>A thread's unread circle and its total line up on one axis.</li>
+<li>Click a day in the Invites calendar to start a New Meeting Invite on that day.</li>
+<li>Preview Below or Beside switches by right-click, by holding Preview, or with an optional split button.</li>
+<li>A divider you can drag sits between the Invites calendar and its list.</li>
+<li>New Mail's outline reads clearly on its glass.</li>
+<li>Web sign-ins and the mail app carry over to DeskPockets' new id.</li>
+<li>A meeting series is laid out only as far as you look.</li>
+<li>PocketPost's search results stand on their own row under the search.</li>
+<li>Switching Light and Dark keeps the reply bar one capsule.</li>
+<li>The reply bar's buttons hover the way action buttons do.</li>
+<li>Filter Bar Rows: Multiple Rows (default) or Single Row.</li>
+<li>The Actions column's foot sits at the bottom from the first frame.</li>
+<li>A PickPocket's Dock badge always matches its pill.</li>
+<li>A PickPocket from the old id is made again under today's id, and leftovers with no pocket go to the Trash.</li>
+<li>An asked-first action button runs as it was saved once you answer.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2266/DeskPockets-0.6.2266.dmg" length="53492151" type="application/octet-stream" sparkle:edSignature="2nPuWmAw1uTD9rZEtTHETQ+sC9oDGicKZfRstTESimT3BCum4hNjFqSspIhyVTdptnn1sKZXBIc3EOgRoF8iAA=="/>
+    </item>
+    <item>
       <title>Version 0.6.2265</title>
       <pubDate>Thu, 17 Dec 2026 09:33:49 -0600</pubDate>
       <sparkle:version>2596</sparkle:version>
