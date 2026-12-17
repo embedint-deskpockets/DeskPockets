@@ -3,6 +3,17 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2265</title>
+      <pubDate>Thu, 17 Dec 2026 09:33:49 -0600</pubDate>
+      <sparkle:version>2596</sparkle:version>
+      <sparkle:shortVersionString>0.6.2265</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Clicking a popped-out pocket from another app brings only its window forward, never the whole desk, including with tap to click.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2265/DeskPockets-0.6.2265.dmg" length="53377986" type="application/octet-stream" sparkle:edSignature="lS7ohanxgolDfL+w4jVK0GPSWYvRrS4B34k3d6QrZ7faFZOB8Ok0EgddsMun+Gceh4gWtxB8oy+RkSz1JAbEAw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2264</title>
       <pubDate>Thu, 17 Dec 2026 09:16:39 -0600</pubDate>
       <sparkle:version>2595</sparkle:version>
