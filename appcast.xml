@@ -3,6 +3,20 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2302</title>
+      <pubDate>Tue, 22 Dec 2026 14:20:31 -0600</pubDate>
+      <sparkle:version>2633</sparkle:version>
+      <sparkle:shortVersionString>0.6.2302</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>A background picture saved over the old one under the same name shows behind a folder pocket's filter tabs right away. In 0.6.2301 it could wait until something else in the row changed.</li>
+<li>The info lines under icons show as soon as they are read in popped-out pockets, portals, and menu bar pockets, and no longer make every desk lay out again.</li>
+<li>The separate Preview pocket's Actions column has the clear grey divider lines too, in Light and Dark.</li>
+<li>A slow scroll of PocketPost's message list writes one line to the log, so its cause can be found. Nothing looks different.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2302/DeskPockets-0.6.2302.dmg" length="54105878" type="application/octet-stream" sparkle:edSignature="dcyw83cWbqzmKBUYawKaR+qciVC6bgGZIwDCkpSgOFHCRH7wPndTr3r6fG2jLDdv5ru3ztfQZTD1FH5vf9hxBw=="/>
+    </item>
+    <item>
       <title>Version 0.6.2301</title>
       <pubDate>Tue, 22 Dec 2026 12:38:29 -0600</pubDate>
       <sparkle:version>2632</sparkle:version>
