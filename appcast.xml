@@ -3,6 +3,497 @@
   <channel>
     <title>DeskPockets</title>
     <item>
+      <title>Version 0.6.2333</title>
+      <pubDate>Thu, 24 Dec 2026 19:56:09 -0600</pubDate>
+      <sparkle:version>2664</sparkle:version>
+      <sparkle:shortVersionString>0.6.2333</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>On Gmail, an Archive, or its Undo, is kept if you quit before Gmail answers, and is sent once when DeskPockets next opens within ten minutes.</li>
+<li>In a file pocket's filter bar, a folder tab hidden behind &gt;&gt; lights the &gt;&gt; and is ticked in its menu while you are in that folder.</li>
+<li>If you undo or redo moving a message and quit before the mail server answers, the message still ends up where you put it, the next time DeskPockets opens within ten minutes.</li>
+<li>Read, unread, and flag marks on messages that a filter tab found, outside the open folder's own list, are kept through a quit too, and sent once when DeskPockets next opens.</li>
+<li>In a file pocket's filter bar, All is highlighted whenever no other filter is picked, also while a folder tab is lit for the folder you are in.</li>
+<li>Read, unread, and flag marks you make in the folder you have open are kept if you quit while offline or before the mail server answers, and are sent the next time DeskPockets opens.</li>
+<li>If you quit before the mail server answers, a letter you just moved, or a mark you just made in another folder, is sent again if you reopen DeskPockets within ten minutes.</li>
+<li>If DeskPockets stops while you correct an account's server, your waiting letters and drafts are found and moved the next time it opens.</li>
+<li>A kept draft that can't be read is left as it is, and DeskPockets now tells you about it.</li>
+<li>In a Light pocket set to write white, the list header and the foot bar are the older, darker shade again.</li>
+<li>Undoing the removal of a PocketPost pocket brings back its filter tabs, their order, and its More Tabs list.</li>
+<li>If DeskPockets stops partway through swapping, removing, or loading pockets, each pocket's notes, colors, and mail settings are put right the next time it opens.</li>
+<li>When a mail server refuses something, the message that says so stays up until you do something else.</li>
+<li>Mail lists and meeting settings that can't be read are never written over, and one damaged meeting setting no longer resets the rest.</li>
+<li>In PocketPost's Look &amp; Feel, the Message List section opens with List Style again, and Settings search finds words it was missing.</li>
+<li>Switching a pocket from List to Icons and back no longer leaves pieces of the list on the desk.</li>
+<li>When you change a repeating meeting that began in 2025 or earlier, its winter meetings stay at the right hour for your guests, now that Alberta no longer changes its clocks.</li>
+<li>A snoozed letter that has moved to the Online Archive comes back on time, unread, and announced.</li>
+<li>Two desk sets with the same name each keep their own desk, and renaming one no longer removes the other.</li>
+<li>A PocketPad note that can't be opened is never cleared, and unsaved words that can't be read are put aside instead of written over.</li>
+<li>If the record of your earlier background blur is damaged, it is kept, and whatever can be read is given back.</li>
+<li>A snoozed letter comes back on time even when no pocket shows its account, and one that has moved to another folder is no longer forgotten.</li>
+<li>A letter you put in the Trash is no longer waited on for a reply. Undo starts the wait again.</li>
+<li>No reply yet shows only after PocketPost has looked for the reply.</li>
+<li>A flag's day stays the same day when you change time zones.</li>
+<li>When the Online Archive refuses a change, the message about it stays on the line for a minute.</li>
+<li>If the settings file is damaged, DeskPockets goes back to its last good copy, or loses only the part that can't be read.</li>
+<li>A desk set that can't be read is never saved over, and a set isn't put on when the desk you have can't be kept first.</li>
+<li>Pocket names fade in and out with less work for the Mac.</li>
+<li>A repeating Microsoft 365 meeting now shows on every one of its days in the Invites calendar, with moved, cancelled, and last days kept.</li>
+<li>A meeting Microsoft was too busy to send is asked for again, and answering one day of a repeating meeting marks only that day.</li>
+<li>All-day invites keep their day when you change time zones.</li>
+<li>A letter whose send was never answered is no longer sent again by itself, so nobody gets it twice.</li>
+<li>A sent letter no longer leaves its old draft behind, and a deleted draft always lands in the Trash.</li>
+<li>A message moved while the connection drops never ends up in both folders, and an answered or forwarded mark is sent again if it didn't go.</li>
+<li>Forwarded and redirected mail keeps its accents and its attached letters whole, and moving GIFs keep moving.</li>
+<li>Compress, Replace, Undo, and dragging several files never write over, lose, or misplace a file.</li>
+<li>Swapping or removing PocketPad pockets never loses a note or opens it in another pocket.</li>
+<li>A flag given a new day gets a new reminder, even if you deleted the old one.</li>
+<li>In the Preview, a message always keeps its sender, To line, and stamp. If the whole letter doesn't arrive, PocketPost asks for it again and never shows its first words as if they were all of it.</li>
+<li>Codes like [cid:image001.png] that stand for pictures no longer show in the message list.</li>
+<li>PocketPad keeps what you type when a file can't be saved or read, and never writes it over a file it couldn't read.</li>
+<li>If a file changed while PocketPad was keeping words for it, PocketPad asks which version to keep when you open it. The other one stays on disk.</li>
+<li>In PocketPad's vim keys, :w and :wa say written only when the file has the words.</li>
+<li>A photo in a letter goes at its own size instead of many times bigger, without the place it was taken. Attached files go as they are.</li>
+<li>A picture saved or shared from a letter gets a name that fits what it is.</li>
+<li>When a letter may already have gone, the line over the list says Check Sent before resending in full.</li>
+<li>Icon Size, Icon Spacing, Icon Label Position, and Image Strength left on Default keep following All Pockets.</li>
+<li>A Light pocket of files, links, or shelf items over a dark wallpaper writes its names in white where the dark writing couldn't be read.</li>
+<li>A note you type on a message in the Preview is size 16, the same as the letter.</li>
+<li>A Send Later letter that Exchange didn't confirm is never sent twice. PocketPost checks whether it went, and if it can't tell, it asks you to check Sent first.</li>
+<li>A file you opened from a message and then changed is kept. Before, a tidy-up could remove your changes.</li>
+<li>New mail from a blocked sender goes to Junk even when another account is showing.</li>
+<li>A reply that comes to a later letter in a conversation, or while another list is showing, ends the wait for an answer. A nudge you sent from another of your accounts doesn't.</li>
+<li>A folder that didn't come through while PocketPost was reading them all is read again, and changes you make in a folder while it is being read stay.</li>
+<li>Attachments with no name are shown, and a file is no longer hidden because another part of the message mentions it.</li>
+<li>A mark, a rule's move, or a heart that the mail server was too busy for is sent again.</li>
+<li>The desk lays itself out in about half the time.</li>
+<li>In PocketPlanner in Dark, a selected task above a Topic heading can be read.</li>
+<li>Searching Settings lists PocketPost's groups only when a pocket holds PocketPost.</li>
+<li>On a narrow list, the date stamp moves to the top right wherever it would cover a message's words.</li>
+<li>After a macOS scheme, writing on a pocket color you picked turns white or dark grey where it couldn't be read. If you chose a Text Color, it stays as you chose it.</li>
+<li>A Topic header grows to show every tag and its note when they don't fit beside the name.</li>
+<li>Spaces and dividers in a filter tab bar act like tabs: one that doesn't fit goes in the row's &gt;&gt; menu, where you can remove it. In PocketPost on Multiple Rows, it starts the next row.</li>
+<li>In file pockets and PocketPost, a space or divider can be dragged into the &gt;&gt; menu and back out.</li>
+<li>The Pinned tab stays in the filter tab bar when the last pin comes off, and shows 0.</li>
+<li>The ring around the chosen message is lighter on dark cards, so it shows on every pocket.</li>
+<li>New Mail in a PocketPost on the desk in Dark has the same darker button as in a window of its own.</li>
+<li>In the filter tab bar's menus, Show Spaces now comes right after the two spaces, with a line between it and Add Divider.</li>
+<li>A flagged message ticked off in PocketPlanner now reaches every mail server, not only Microsoft's.</li>
+<li>A new date on a flagged message goes to the mailbox the message lives in, including the Online Archive.</li>
+<li>An older flag change still waiting to be sent no longer undoes a Mark Complete.</li>
+<li>Running rules on a folder no longer skips the second copy when the folder holds the same message twice.</li>
+<li>When a mail server doesn't answer, PocketPost asks for the folder list again by itself, waiting a little longer each time.</li>
+<li>A move the server never answered is tried again. PocketPost checks it is still the same message first, and an Undo or a newer move cancels it. A move you make yourself is tried for 10 minutes at most.</li>
+<li>A rule's marks and moves in a folder that isn't open are tried again too.</li>
+<li>A flag's day, a Mark Complete, or a Clear that Outlook refuses stays in PocketPost and is sent again, even after a quit. Before, the next refresh could undo it.</li>
+<li>A task from a flagged message ticked off in PocketPlanner reaches Outlook even when no pocket has that message loaded.</li>
+<li>Pins and flags wait their turn for each account, so Outlook isn't asked for too much at once.</li>
+<li>A popped-out folder is laid out again only when something it shows has changed. Before, saving a setting in any pocket did it too, even while you scrolled.</li>
+<li>A pin that Outlook refuses stays in PocketPost and is sent again after 10 minutes. Before, the next refresh could take it off.</li>
+<li>Picking another account no longer sends all of its pins to Outlook at once.</li>
+<li>One message Outlook can't find no longer stops the rest of its conversation from being pinned.</li>
+<li>A rule's waiting work is kept when the app quits. It is let go after 7 days, when its message is gone, or when its account is removed.</li>
+<li>PocketPost on Two Rows: picking a filter tab from the &gt;&gt; menu keeps the bar's rows as they are.</li>
+<li>PocketPost with mailbox tabs: a filter tab you drag, or drop in from the &gt;&gt; menu, lands where you let go.</li>
+<li>PocketPost on One Row: starting a drag no longer brings back a space that was out of sight.</li>
+<li>PocketPlanner: Add Space from All's right-click menu puts it right after All, and a space at the end no longer pushes a tab behind the &gt;&gt;.</li>
+<li>A wide Flexible Space can be dragged past the tab beside it.</li>
+<li>A rule that had to wait for the folder list acts only on the message, folder, and account it was meant for, even after you switch account or folder.</li>
+<li>A search with OR between a word and an operator, as in invoice OR from:bob, finds either one.</li>
+<li>Scrolling a very full folder takes a little less work.</li>
+<li>New Mail in a popped-out Dark window has its darker button back, so its outline shows as it did on 7 December.</li>
+<li>PocketPlanner's filter tabs can be dragged into any order, and take Add Space, Add Flexible Space, Add Divider, and Show Spaces.</li>
+<li>The Actions column's lines in the separate Preview pocket show in both Light and Dark.</li>
+<li>A letter is always saved somewhere while it is sent, held for Undo Send, or taken back.</li>
+<li>A draft moved to another account and then thrown away is gone from both.</li>
+<li>A name with an accent goes out properly, and &quot;Núñez, José&quot; coming in is one person.</li>
+<li>Two spaces in a row in a subject or a file's name are kept, and a picture dropped into a letter keeps its file's whole name.</li>
+<li>Undo Send brings back the Topic you picked, and a draft is saved when only its importance or sensitivity changed.</li>
+<li>Add Divider puts a thin line between filter tabs, beside Add Space and Add Flexible Space, in PocketPost and folder pockets.</li>
+<li>Show Spaces puts a faint background behind the spaces on a filter tab bar, so you can see where they are. It is off until you tick it.</li>
+<li>PocketPlanner and PocketPad opened from the menu bar have all their bars and boxes again, as in their own windows.</li>
+<li>A draft is kept when all you changed is the account it is From.</li>
+<li>A mail server that is slow to take a letter gets it once, never twice.</li>
+<li>A redirect that fails waits in the Outbox, says why, and is tried again.</li>
+<li>In Light, a pin you have set shows its deep edge again when you point at its card.</li>
+<li>Space and Flexible Space for the filter tab bar, in PocketPost and folder pockets. Add them with a right-click on a tab, or from the bottom of the &gt;&gt; menu. A Space is a fixed gap, and a Flexible Space pushes the tabs after it to the far side. Drag one like a tab, and right-click it to remove it. Add as many as you like, on one row or two. They are kept over a quit.</li>
+<li>Opening the Actions column in PocketPost fits the message to the room left beside it. A newsletter's right side no longer runs under the column. A zoom you picked yourself is left alone.</li>
+<li>PocketPost's filter tabs stay put in every folder. Pinned and Delayed used to leave the bar in a folder such as Archive or Receipts, and the tabs after them slid.</li>
+<li>In Light, the search scope buttons not chosen (This Folder, All Folders, and Search Server) wear the same pale glass as Filter, not a flat blue. Dark is as it was.</li>
+<li>A mailbox and its Preview look right as soon as they open: set pins wear no rim in Dark, the Pinned box closes only at its end, and the wax seal wears its own green. That used to take a change of Light and Dark or of scheme.</li>
+<li>Settings, a pocket's own Settings, and PocketPost Settings open in front of every pocket window and take the keyboard, each time they are shown or asked for again. So do the Software Update windows, the one the daily automatic check opens included. A click on a pocket still brings it back over Settings.</li>
+<li>Dragging a filter tab along the bar no longer leaves the tabs it passes lit. Only the tab you carry is lit, and after you let go, only the one under the pointer. PocketPost and folder pockets both.</li>
+<li>A message's words are easy to read on a Dark pocket's card with Blur off over a pale wallpaper. They were nearly black there. HTML mail that shows the card through, and mail open while the pocket turns Dark, are fixed too.</li>
+<li>The ... button that shows quoted text in PocketPost is the same small pill in every message. In some it stretched across the whole message.</li>
+<li>A popped-out PocketPad looks and works like the docked one: the plates stand behind its buttons, the search button opens the find bar in the same place with the same glide, and the glass or Close shuts it. A popped-out PocketPlanner keeps its foot bar.</li>
+<li>When a PocketPost tab search fails because the account is signed out, signing back in runs it again by itself, so the list and its unread count agree without a restart. The notice says to finish connecting.</li>
+<li>PocketPost's meeting invite form uses its width: the details sit on the left and Notes on the right, and everyone asked is listed with their answer, such as &quot;Accepted Dec 19 at 2:00 PM&quot;, &quot;No reply&quot;, or &quot;Not answered yet&quot;. In a narrow window Notes stands underneath.</li>
+<li>After a colour scheme change, or the Mac's switch between Light and Dark, the icons on a thread's Reply, Reply All, Forward, and New Message buttons stay the size they opened at, and the buttons keep their own look. They used to come back slightly smaller.</li>
+<li>A message in a thread works out its background colour once per layout instead of about twenty times. This is a small saving, and nothing looks different.</li>
+<li>A background picture saved over the old one under the same name shows behind a folder pocket's filter tabs right away. In 0.6.2301 it could wait until something else in the row changed.</li>
+<li>The info lines under icons show as soon as they are read in popped-out pockets, portals, and menu bar pockets, and no longer make every desk lay out again.</li>
+<li>The separate Preview pocket's Actions column has the clear grey divider lines too, in Light and Dark.</li>
+<li>A slow scroll of PocketPost's message list writes one line to the log, so its cause can be found. Nothing looks different.</li>
+<li>In PocketPost's list, a thread's mark has its own room when stamps are off, pictures are off, or stamps sit at the end, so it no longer runs into the sender and subject. Names start further right on every card in those three setups.</li>
+<li>A folder pocket's filter tabs are laid out again only when something about them changes, so scrolling does less work.</li>
+<li>While you scroll a thread in PocketPost, the reply bar and the Actions button always show. The next message's take over in the same step, with no gap between two messages.</li>
+<li>The divider lines in PocketPost's Actions column are a clear grey that is easy to see, in Light and Dark.</li>
+<li>PocketPad's colour swatches stay in line while the editing bar slides in or out. They used to land slightly too far right.</li>
+<li>In the composer, an address you haven't finished, such as one with a quote or bracket still open, stays as you typed it. It is never dropped or turned into a broken card, and the people before it still become cards.</li>
+<li>In Dark, the line between PocketPost's two rows of filter tabs is the same light grey as the border around Pinned.</li>
+<li>The first moment of a scroll in a folder pocket, after a rest, comes about 10% sooner.</li>
+<li>With Increase Contrast on, PocketPad's formatting buttons show their plates from the start.</li>
+<li>PocketPost's chosen filter tab wears the pocket's own colour, the same blue as Month in the Invites calendar, and a tab under the pointer has its own clear shade in Light and Dark.</li>
+<li>PocketPost's chosen search pill and its lit search field match the chosen filter tab.</li>
+<li>Flat List rows are evenly spaced again when you zoom in, with the marks under the words included.</li>
+<li>Opening a folder pocket with a find row no longer causes a late redraw partway through a scroll.</li>
+<li>While you scroll a message in PocketPost, its reply bar and Actions column stay at the top, in reach. In a thread, the next message's take over when it reaches them.</li>
+<li>At the very end of a thread, the reply bar goes to the last message, while the Actions column stays with the message above it.</li>
+<li>In Flat List, a thread's row loses the empty band over its words, and its bracket spans the whole row.</li>
+<li>Meeting Invite stays lit while its calendar is open, so you can see it is on, and goes back when the calendar closes.</li>
+<li>The Invites calendar's day names, day numbers, and meetings read clearly in Light.</li>
+<li>The question that confirms combining tags opens on top of every other window.</li>
+<li>A new filter can't be saved with a name another filter already has, the name it opens with included.</li>
+<li>In Dark, pointing at a button in the reply bar shows the pocket's own colour.</li>
+<li>The update window opens on top of every pocket, raised ones included.</li>
+<li>A brand colour you pick shows at once in Settings and every open window, with no wait for a redraw.</li>
+<li>The composer's To field stands the standard gap from the Contacts button, its focus ring included.</li>
+<li>An invite waiting on a proposed new time spells organizer the way your region does.</li>
+<li>PocketPost's search field lights in the chosen tab's colour while the list shows search results, and goes plain again when the search is cleared.</li>
+<li>Settings &gt; Meetings has Join by default: a new invite starts on your choice, or out of the box on Microsoft Teams if it is installed, then Google Meet, then Zoom, then Invite only.</li>
+<li>The Invites calendar pages with the mouse: scroll or swipe the month view for the next or previous month, and swipe sideways in Week and Day.</li>
+<li>In Dark, the open message's card, the composer's fields, and the popped-out Preview wear the pocket's own Dark card colour, not brown or black.</li>
+<li>A thread's count is regular weight and reads on every row, the chosen one included.</li>
+<li>In PocketPost's search, the X in the field clears the words, and a round X beside the field closes the search. The results bar no longer has a Clear Search button.</li>
+<li>Every meeting in the month shows on its day in the Invites calendar, ones known only from their replies included.</li>
+<li>The Invites calendar has a Today button at the left of its title row, back to today in Month, Week, or Day.</li>
+<li>Settings switches that are on wear the brand colour you picked, the same as the ticked checkboxes, for all four brand colours.</li>
+<li>The update alert, and any other window no pocket opened, wears the brand colour you picked, not turquoise.</li>
+<li>The chosen Settings tab's glyph and word are the same brand colour.</li>
+<li>The Escape keys field in Settings &gt; Pockets is wide enough to see and change its keys.</li>
+<li>PocketSolve's 48S shift keys keep their orange and blue, with readable white glyphs, over any wallpaper.</li>
+<li>In Dark, the Invites week calendar stands on the card blue the list rows rest on, not black.</li>
+<li>Help opened again after a close shows at once.</li>
+<li>Filters ask fairly: a blank row under any of no longer matches every message, List rows read the id inside a List-Id's brackets, an empty Days Old row asks nothing, and 1,5 reads as 1.5 days.</li>
+<li>Any Text with is, begins with, or ends with asks the whole phrase, and VIP and Date rows say what they ask.</li>
+<li>Mail reads what was sent: soft line breaks, Latin-1 and Chinese text, lists and blocks on their own lines, arrows and hearts, attachment names, and a text attachment kept as a file, not the body.</li>
+<li>An all-day repeating meeting ends at midnight, even across a clock change.</li>
+<li>Zoomed far in, a stacked card whose subject wraps stands its buttons, day, and flag under the subject and preview, not above them.</li>
+<li>Find marks follow words typed while the search is open, including a match typed back in and a search that found nothing at first.</li>
+<li>Sales Tax starts in your own province for every Canadian time zone, Goose Bay, Blanc-Sablon, Resolute, Creston, Dawson Creek, and Fort Nelson included.</li>
+<li>The More tab: the » at the end of the filter bar lists the filters that do not fit, and picking one puts it on the bar.</li>
+<li>Names are unique: the Filter window won't save a name another tab, filter, or folder already has, and says so.</li>
+<li>A set with one pocket says 1 pocket, not 1 pockets.</li>
+<li>PocketPost's Actions column has a little room under the line below the Actions button and above the line over the foot buttons.</li>
+<li>New Mail's outline is back to the colour it had before.</li>
+<li>Show Warnings Again counts every warning you switched off, including one that has no description.</li>
+<li>Removing several pockets at once carries the notes of a pocket that is still launching, so they are not lost.</li>
+<li>A saved filter's tab reads the name you saved it under: a filter named Travel reads Travel, in PocketPost and in Files &amp; Folders.</li>
+<li>The Invites calendar's chosen Month, Week, or Day wears the pocket's colour again.</li>
+<li>Display Settings… sits at the top of the desk menu's Desk section, above Desktop Wallpaper and Widgets, and opens Displays.</li>
+<li>Meetings you made drag to a new time in the Invites week and day views; someone else's meeting lands with a dashed outline until they agree.</li>
+<li>A pocket swapped by its badge comes out at the next launch if it was out when DeskPockets quit.</li>
+<li>The Invites calendar's &lt; back arrow sits beside Month, Week, and Day, in the list and in the Preview, instead of at the far left.</li>
+<li>The Invites calendar's divider shows as a thin line with a handle in the calendar's ink, so it reads as something to drag.</li>
+<li>A meeting set to repeat on a day of the month and a weekday (say, the Friday that falls on the 13th) meets only on days that are both.</li>
+<li>New Mail's resting outline on glass reads clearly in front again, in every pocket colour, Light and Dark.</li>
+<li>Removing several pockets at once keeps a pocket that is out staying out, even one just launched with no window yet.</li>
+<li>An invite's next meeting is the one held soonest, and a series whose last meeting moved ends when that meeting does.</li>
+<li>When the chosen thread leaves the list (archived, junked, or moved), the Preview moves on to the next one again.</li>
+<li>The Actions column scrolls between its head and foot when it holds more actions than fit, drags its buttons like the filter tabs, and takes dividers from a button beside the +.</li>
+<li>In a Multiple Rows filter bar, each row stands on its own, and each row's » says which row it is.</li>
+<li>The Mac's default apps come across under today's name.</li>
+<li>The meeting form's Starts, Ends, and Join pickers stay inside their column, so the form no longer stalls on opening.</li>
+<li>PocketPost's filter bar track keeps both ends in place whichever tab is picked.</li>
+<li>The Template menu and its Delete question quote names in curly quotes, and an emptied template name keeps the name it had.</li>
+<li>Moving the pointer over the desk measures only the badges it could be over, and filter rows retell their tab names only when they change (faster).</li>
+<li>A Topic's card kept over a change elsewhere in PocketPost paints as a fresh list does.</li>
+<li>An old repeating meeting shows today's date in its invite, not one from years ago.</li>
+<li>A repeating meeting saved to the Mac's calendar keeps its repeat, and meetings taken out of a series stay out when the series moves.</li>
+<li>The chosen filter tab in PocketPost stands clearly apart from its bar in every pocket colour, and always reads stronger than a hovered tab.</li>
+<li>Meeting invites: a name with quotes, a comma, or a semicolon stays one person; an optional guest stays optional; a renamed calendar is still where Save the Meeting To starts.</li>
+<li>A changed repeating meeting still repeats for its guests, and changing one meeting of a series changes only that one.</li>
+<li>A half-made invite is kept with its draft, is sent once, and the form uses the composer's width.</li>
+<li>An old daily series still shows on the Invites calendar today.</li>
+<li>Closing a portal or pocket no longer pops another popped-out pocket back onto the desktop.</li>
+<li>A reply sent with a file lists that file in its Preview at once, before Sent catches up.</li>
+<li>PocketPost's Preview popped in wears its rows' colours, in Light and Dark.</li>
+<li>After Pop In, PocketPost's list picks the thread the Preview shows.</li>
+<li>A finished message fetch lets go of the pocket that asked for it.</li>
+<li>Unticking a tab in the Tabs menu takes it off the bar, and a tab sharing a name says what it is (&quot;Outbox Folder&quot;). Saved filters are listed in the Tabs menu too.</li>
+<li>The mouse's back and forward buttons step PocketPost's mail list, as a swipe does.</li>
+<li>The Save button in the action sheets reads clearly, lit and greyed, in the pocket colour.</li>
+<li>PocketPost's filter tabs never move when one is picked.</li>
+<li>Action buttons rearrange by a real drag, in the Actions column and in the sheet.</li>
+<li>The step menu comes in three groups: adding steps on top, removing steps at the bottom, and Archive, Move to Junk, and Move to Trash by themselves. Move to Trash is new.</li>
+<li>Every action step acts on the message you are looking at, unless Run on the whole thread is ticked.</li>
+<li>Each invitee shows their answer and when they gave it.</li>
+<li>Make and edit invites from the Invites calendar: click a day or slot to start one, right-click a meeting to edit or open it, and switch Month, Week, or Day.</li>
+<li>A cancelled draft is thrown away and leaves its conversation.</li>
+<li>Meeting Invite hovers in the pocket's colour, like the composer's other buttons.</li>
+<li>The Actions column's lines read as clearly as the reply bar's divider.</li>
+<li>The subject highlight sits centred top to bottom on its words.</li>
+<li>The mouse's back and forward buttons step through portals, folders, and the slideshow again.</li>
+<li>A thread's unread circle and its total line up on one axis.</li>
+<li>Click a day in the Invites calendar to start a New Meeting Invite on that day.</li>
+<li>Preview Below or Beside switches by right-click, by holding Preview, or with an optional split button.</li>
+<li>A divider you can drag sits between the Invites calendar and its list.</li>
+<li>New Mail's outline reads clearly on its glass.</li>
+<li>Web sign-ins and the mail app carry over to DeskPockets' new id.</li>
+<li>A meeting series is laid out only as far as you look.</li>
+<li>PocketPost's search results stand on their own row under the search.</li>
+<li>Switching Light and Dark keeps the reply bar one capsule.</li>
+<li>The reply bar's buttons hover the way action buttons do.</li>
+<li>Filter Bar Rows: Multiple Rows (default) or Single Row.</li>
+<li>The Actions column's foot sits at the bottom from the first frame.</li>
+<li>A PickPocket's Dock badge always matches its pill.</li>
+<li>A PickPocket from the old id is made again under today's id, and leftovers with no pocket go to the Trash.</li>
+<li>An asked-first action button runs as it was saved once you answer.</li>
+<li>Clicking a popped-out pocket from another app brings only its window, never the desk, also when you tap to click.</li>
+<li>New Meeting Invite picks its time on our calendar inside the composer, your own meetings open there for changes, and Only This Event changes the day you clicked.</li>
+<li>In the Invites calendar the first of the next month draws as outside the month.</li>
+<li>Edit... can rename a button whose steps all come from a newer build.</li>
+<li>The Invites calendar moves today's ring at midnight, and to the new month on a month end, when left open overnight.</li>
+<li>New Meeting Invite in the composer: pick a day and time, the meeting account, and who to invite, and it goes out as a real calendar invite.</li>
+<li>Meetings keep their time on a day the clocks change, and an all-day meeting stays on its own day.</li>
+<li>After Undo, a message keeps its own colour and tags instead of taking its thread's.</li>
+<li>Each action button opens one Edit panel, says only the Move it runs, and keeps steps it cannot read or that come from a newer version.</li>
+<li>The Invites calendar follows the newest mail: a cancelled meeting leaves it, a moved meeting shows once where it went, one moved meeting of a series shows at its new time, and the days spilling in from the months either side show their meetings.</li>
+<li>Our own meetings calendar, month, week, and day, with paging.</li>
+<li>The Invites filter splits in two: a month calendar on top with &lt; and &gt;, the invite cards below; a day with meetings shows them.</li>
+<li>Invite cards show your answer: green ✓ Accepted, orange ~ Tentative, red ✗ Declined, and ? Not answered on an outlined pill.</li>
+<li>A meeting you organised opens in the composer from the Invites calendar; anyone else's opens the invite preview.</li>
+<li>Drag an action button up or down the Actions column to rearrange it.</li>
+<li>Meetings groundwork: a meeting draft that goes out through your signed-in account as a calendar invite, a default calendar for meetings, and replies to an invite folded into it.</li>
+<li>A meeting you organised opens for changes; sending again updates the meeting.</li>
+<li>The Actions column slides narrow and wide when names go off and on, with the + and names button in a foot bar that stays inside a short card.</li>
+<li>Add Divider, in the + menu, the Actions menu, and Settings, puts a thin line between action buttons.</li>
+<li>Ending a find in a popped-out window ends it in that window.</li>
+<li>Finds are quicker: typing in one find leaves the other finds alone, and the same words sent again look nothing up.</li>
+<li>PocketSolve's number boxes follow Show Thousands Separators, and an edited number reads in every region.</li>
+<li>New Folder, New Text File, and New File in a popped-out window ask the name, like on the desk.</li>
+<li>A button at the foot of the Actions column flips the action buttons between names and glyphs only.</li>
+<li>PocketSolve's numbers follow a change of region while the app runs.</li>
+<li>Copy on a PocketSolve answer takes the whole number in every region, whatever its grouping or digits.</li>
+<li>A Strength drag in Settings reaches popped-out pocket windows live, not only after you let go.</li>
+<li>Copy with Units keeps the gap the answer shows: 12.50% no longer copies as 12.50 %.</li>
+<li>In Dark, the Actions column ground takes the window frame's blue.</li>
+<li>A picture arriving repaints a popped-out pocket window too, not only the desk.</li>
+<li>The reply bar is one glass capsule again, with bare buttons and no pill around each.</li>
+<li>PocketSolve's own Copy with Units pastes back in: a DN size and money.</li>
+<li>The Actions button looks set while its column is open, and writes white while lit.</li>
+<li>Every Actions button in the column wears the glass plate.</li>
+<li>Return in the Actions glyph picker keeps the button's glyph when nothing is picked.</li>
+<li>Copy in PocketSolve takes the whole number in every region, and money answers copy.</li>
+<li>Every pipe table cell copies: a DN as &quot;DN 15&quot;, and a size with its inch mark.</li>
+<li>Selecting on the desk repaints less.</li>
+<li>A Topic given in another pocket now reaches a conversation that was hidden behind a draft.</li>
+<li>Clicking a banner or a row now opens what you clicked last, even while an earlier banner is still loading.</li>
+<li>The desk keeps its tooltips, and found files repaint only when something about them changed.</li>
+<li>In an Actions button, a Colour step set to No Colour now takes the colour off the message and its conversation.</li>
+<li>A new Actions step, Clear all tags, takes every tag off the message and its conversation in one go.</li>
+<li>Marking mail read is quicker in big mailboxes.</li>
+<li>Reopening a launcher pocket leaves the desk down, and Mopen is known by its new app id.</li>
+<li>Folder pocket and PocketPost filter tabs show their picked and hovered tab in the pocket's colour, not grey.</li>
+<li>An unpicked coloured filter tab in PocketPost writes its name in its colour, so it is easy to pick out.</li>
+<li>The Actions button sits on top of the Actions column like a tab, with the other buttons to its left, and every Actions button holds its whole name.</li>
+<li>The Actions glyph picker is a rectangular grid you can search.</li>
+<li>A new letter is in PocketPost's list before any banner, badge, ticker, or count tells you about it.</li>
+<li>DeskPockets now has the app id com.embedint.deskpockets. Settings and data come across; macOS asks once more for its permissions.</li>
+<li>The app carries no real mail addresses or mail data; its examples use example.com.</li>
+<li>The Actions button glyph picker offers many more glyphs, in groups: Mail, Stationery, Home, Work, Medical, and Other.</li>
+<li>Clicking a mail notification for a letter not fetched yet fetches it and opens it, never a blank preview.</li>
+<li>The Actions buttons keep their size and labels over the glass column.</li>
+<li>The column behind the reading pane's Actions buttons shows the pocket's own glass, not solid grey.</li>
+<li>Mail tickers settle their read marks faster when more than one mail account is set up.</li>
+<li>A pin or unpin made on a conversation in another pocket now moves its draft's row in Drafts and stays put.</li>
+<li>Check for Updates… is on the DeskPockets menu-bar icon's menu too, just above Settings….</li>
+<li>A pin or unpin made in Outlook or Gmail moves the draft's row in Drafts at once.</li>
+<li>A notice card (a refused drop, a self-sorting pocket, or a shortcut card) shows and goes without redrawing the whole desk.</li>
+<li>Marking a letter read or unread by hand updates the mail ticker faster.</li>
+<li>A pin on a draft in Drafts or a letter in Sent now reaches Gmail and Outlook, and their unpins come back.</li>
+<li>Pinning a letter in Sent pins its whole conversation.</li>
+<li>Marking a letter read updates the mail ticker faster.</li>
+<li>A search left open no longer lays out the desk at every idle check, and files found by what they contain no longer drop out of the pocket between checks.</li>
+<li>The first letter in Pinned holds its words at the same height as the letters below it again.</li>
+<li>The mail ticker refreshes faster: it looks only at the newest letters it can show instead of every unread one.</li>
+<li>A search left open no longer lays the desk out twice at every check when it finds nothing new.</li>
+<li>Holding down a shelf's plus, a lock, or a heading redraws only that control while held, not the whole desk.</li>
+<li>Marking a letter read or unread recounts only the tabs it can change, so it answers faster, and a VIP, an invite, or an Urgent mark now updates its own tab count at once.</li>
+<li>Opening or shutting a list pocket's disclosure triangle redraws only that pocket, not the whole desk.</li>
+<li>In Drafts, the Preview's pin on a draft pins or unpins its whole conversation, and the row moves in or out of Pinned at once.</li>
+<li>Marking a letter read or unread no longer walks every row, so the list answers faster.</li>
+<li>In Drafts, Pin or Unpin on one draft of a conversation lights or clears every draft of that conversation, and of its Topic.</li>
+<li>Pinning, tagging, or adding a note to a thread no longer walks every letter, so the list answers faster.</li>
+<li>Dragging a name tag or icons on the desk repaints only what moved, not the whole desk.</li>
+<li>Mute Thread on a reply draft in Drafts, or on a later letter in Sent, mutes its whole conversation.</li>
+<li>In the Drafts and Sent tabs, putting a reply in a Topic puts its whole conversation there, and the menu ticks the Topic it's in. Before, the Topic was lost after a reload.</li>
+<li>With several pinned drafts chosen in the Drafts tab, the pin choice offers Unpin and unpins them together.</li>
+<li>When removing a message's task from PocketPlanner will also clear the message's flag, the question says so.</li>
+<li>Junk in the unread popup on a letter a pocket shows moves it the pocket's own way: it leaves the list, and Undo brings it back.</li>
+<li>Removing a message's task from PocketPlanner takes its reminder away too.</li>
+<li>The desk redraws only the pockets a file action, drag, key, list arrow, icon menu, sideways scroll, column drag, or change of active pocket touches, so it stays quicker on a full desk.</li>
+<li>A flag's day now rings as a reminder on its PocketPlanner task straight away, and clearing the flag cancels that reminder.</li>
+<li>Taking a mail task out of PocketPlanner keeps its subtasks in place and clears the message's flag, so the task stays gone.</li>
+<li>A rule that asks for pinned threads now matches the pins the list shows.</li>
+<li>Removing an account another pocket still reads says its saved password or sign-in is kept.</li>
+<li>Keep as Mailing List now says exactly what it kept.</li>
+<li>Pinning and marking threads does less work.</li>
+<li>Adding, removing, tagging, and opening files does less work, so the desk stays quick: layouts and reads happen once, for only what changed.</li>
+<li>Renaming a colour scheme saves once, however many pockets wear it.</li>
+<li>About DeskPockets' Acknowledgements credit Sparkle, which does the updating, and its licence ships in the app.</li>
+<li>DeskPockets keeps itself up to date: it checks for a new version once a day and asks before installing it. Check for Updates… is in the DeskPockets menu, in Settings &gt; General &gt; Updates, and in About DeskPockets.</li>
+<li>About DeskPockets shows the DeskPockets icon, says © 2026 Embedint, and links to the DeskPockets page on GitHub.</li>
+<li>An action button's Unpin step now unpins a thread whose Topic is pinned.</li>
+<li>Removing an account from its last pocket now says how many unsent letters wait in its Outbox and how many flag reminders it has in PocketPlanner, and that both are kept.</li>
+<li>With Dark messages on, writing on a light pocket colour (teal, yellow) stays dark and readable; dark pocket colours keep their light writing.</li>
+<li>Unpinning then pinning a thread in the unread popup pins the thread's opener, as the pocket does, not the old pinned letters.</li>
+<li>A read, heart, pin, or tag made in a pocket's +N list reaches the pocket showing that account, so a read letter no longer turns back to unread.</li>
+<li>The mail ticker works out its letters only when they change, so it costs less while it scrolls.</li>
+<li>An unread popup that renews its list still hands marking read to the pocket, so a letter marked read there after a refresh is read in the pocket too.</li>
+<li>A favourite set or taken off in the unread popup, on a letter the pocket is showing, now reaches the pocket's own letter: its heart, its Remind me day, Undo, and the server follow, as marking read does.</li>
+<li>Clicking the magnifying glass on a pocket's Find in this note closes the bar in one slide: the field no longer lets go first and shows its placeholder, and the words no longer squash on the way out.</li>
+<li>The unread popup's tag menu also offers the tags already on a letter that Settings does not list (a Gmail label, an older tag), ticked, so they can be taken off there too.</li>
+<li>The unread popup's tag menu ignores case, as the mail list does: a letter tagged &quot;family&quot; shows Family ticked, and choosing it takes the tag off.</li>
+<li>A pin, read, or move in the mail list counts the Dock badge once, not twice, so each change is a little quicker.</li>
+<li>A button's Add to Topic step saved with stray spaces opens on its Topic in the button builder, not on New Topic.</li>
+<li>A mail rule says its Topic as it files it, tidied, and says nothing of a blank Topic.</li>
+<li>Escape in a find bar (a note's Find in this note, the Preview's find) lets go of the field and keeps the bar showing, with its words and matches. The magnifier still closes it.</li>
+<li>A button's typed note or new Topic is said trimmed, as the button puts it on.</li>
+<li>A mail rule says which colour it sets (&quot;colour it red&quot;), as the colour pop-up names it.</li>
+<li>A saved filter tab works out only the marks its rules ask about, so a tab like Travel counts and lists faster.</li>
+<li>A mail rule keeps each tag once (&quot;Quotes, quotes&quot; saves one tag), as a run tags it.</li>
+<li>An action button's Add tags or Remove tags step names each tag once, trimmed, as the run tags them.</li>
+<li>Apply Rules to a folder, older mail, or a folder not on show sends the rules' tags to the server, not to this Mac only.</li>
+<li>An action button names its colour as the pop-up does (&quot;Colour: Red&quot;), not by its hex code.</li>
+<li>A mail rule says a set Snooze or Remind Me time plainly (&quot;remind me this evening&quot;, &quot;snooze it until tomorrow morning&quot;).</li>
+<li>A mail rule says &quot;mark it important&quot; the way the picker does.</li>
+<li>Apply Rules Now, and rules run on chosen messages, send their tags to the server at once.</li>
+<li>A mail rule names its mailbox the way the picker does.</li>
+<li>Making, dropping, renaming, undoing, moving, and switching pockets lay the desk out once, not several times.</li>
+<li>A PocketSolve or PocketPlanner kept in its own window keeps its Settings choices, its app shortcut, and a picture box the shape of its window.</li>
+<li>Flags set in Outlook arrive in Mail even when the pinned list is already complete.</li>
+<li>A message ID, tag, or folder with a plus sign reaches Outlook as written.</li>
+<li>A hidden or removed folder tab leaves every pane tab, including ones kept for the next pop-out.</li>
+<li>Undoing a removal brings back the pane tabs, and a folder past the page limit is left to IMAP.</li>
+<li>A busy search index gives way to IMAP, and a renamed tag moves every message.</li>
+<li>A parked pocket keeps its app shortcut, and PocketPad finds a parked PocketSolve's result.</li>
+<li>Changing All Pockets' icon size asks only about pockets that draw icons.</li>
+<li>Settings' Fetch Now, a saved password, and Sign In Again reach a PocketPost in its own window.</li>
+<li>Outlook categories keep their order.</li>
+<li>A mail list read from disk never hides a newer one.</li>
+<li>A long Graph folder is left to IMAP instead of walked afresh at every refresh.</li>
+<li>A swept message body is no longer listed as kept.</li>
+<li>A mail or Pocket Sets folder that cannot be listed no longer sweeps voice recordings aside.</li>
+<li>A resting desk copy of a popped-out PocketPost leaves PocketPlanner's flag tick and clear to the window.</li>
+<li>An invite's answer, removal, and series keep the Graph event id whole.</li>
+<li>An action button's tag pop-up lists tags in the Tags sort.</li>
+<li>An action step keeps a saved value its pop-up lacks, and a button saved untouched writes nothing.</li>
+<li>The Preview asks for layout only when its buttons or reach really change.</li>
+<li>Make Every Pocket Follow keeps a template wearer's list size.</li>
+<li>A parked PocketPlanner counts on the Dock badge, and a renumbered one leaves no reminder behind.</li>
+<li>Old date reminders move to the banner app.</li>
+<li>An unreadable Pocket Set keeps its tick.</li>
+<li>PocketPad's list Default lines name the worn template.</li>
+<li>Pocket Sets are read once at launch and in the mail list sweep, and the Sets tab reads them only when they change.</li>
+<li>PocketPad greys Message Link without searching PocketPost's lists.</li>
+<li>The Preview popup and the mail header ask for layout only when a button comes or goes.</li>
+<li>A tag renamed or combined while the action button panel is open is no longer undone by Save.</li>
+<li>A broken shortcut number in settings no longer resets every setting.</li>
+<li>The misfiled marks sweep sets nothing aside when the Lists folder cannot be read.</li>
+<li>An invite folder that cannot be read now is learnt later.</li>
+<li>Keeping a mail body and opening the mail pane no longer relist whole folders.</li>
+<li>A set's gone-account notice is no longer left for the next set.</li>
+<li>Ctrl-P reads the Sets folder once per press, and the shipped sets are built once.</li>
+<li>A closed Settings window's Sets pane reads no sets until it opens again.</li>
+<li>The Dock badge counts the PocketPlanners once a pass, not twice.</li>
+<li>A mail server's unread report and the Dock log line no longer recount every Dock count.</li>
+<li>The known meeting invites are written once a burst, not once per invite.</li>
+<li>A rule or filter editor left open while you rename a tag or Topic keeps the rename when saved.</li>
+<li>A filter saved just as it was writes nothing, and a removed account sharing an address keeps the index.</li>
+<li>On a nearly full disk, saved mail words still keep a month and are known to be behind.</li>
+<li>A pinned message's words are looked for once, not on every redraw.</li>
+<li>A menu pick on a pocket following All Pockets saves your settings once, not twice.</li>
+<li>Hiding a filter tab, picking a label position, and renaming a pad each save once.</li>
+<li>A tab change or launch no longer reads pinned messages' saved words for rows about to go.</li>
+<li>Unread mail lists waiting to be saved are now written when the app quits.</li>
+<li>Filing mail by a rule is about six times faster (it no longer rebuilds the message index for each message).</li>
+<li>Saved mail words and lists are no longer lost or fetched again when saved during a look, and the list in use stays held.</li>
+<li>Moving files to a pocket, undoing a move, dropping onto a folder or the unfiled strip, fitting a pop-in, and renumbering PocketPlanner reminders each save the settings once.</li>
+<li>A pinned message that leaves one mailbox keeps its words while another mailbox (such as Gmail's All Mail) still holds it, and a removed account leaves no pinned mail, lists, or freshly read words behind.</li>
+<li>Checking whether a sender is a VIP is quicker on long lists, and a found contact picture is saved without holding up the window.</li>
+<li>Fetching new mail does less work when nothing is snoozed.</li>
+<li>An action button or saved filter deleted while its editor was open stays deleted.</li>
+<li>Removing a mail account while its pinned mail was being read no longer leaves that mail's words behind, so adding the account again fetches them fresh.</li>
+<li>New mail arriving in a big mailbox is checked for notifications with much less work.</li>
+<li>A colour guard now lists the selected-words colours from the Dark letter fix (test only).</li>
+<li>Removing a mail account no longer leaves its unread list behind to come back when the account is added again.</li>
+<li>Fewer disk writes, reads, and layouts across the desk (ten small fixes).</li>
+<li>Opening several links at once into a website pocket loses none: the extras open in your browser.</li>
+<li>A loaded set of pockets lays out once instead of several times.</li>
+<li>A mail pocket's title check runs once per turn instead of several times.</li>
+<li>Ticking a thread's task writes its flags once.</li>
+<li>Allowing several senders or removing several VIPs at once writes the list once, so its previous copy is the list from before the click.</li>
+<li>Picking an icon size or spacing writes once, and picking the one already ticked writes nothing.</li>
+<li>Remove Tab on a shown folder tab, a template Update with nothing changed, and New Note on a blank page write once or not at all.</li>
+<li>Dropping a folder tab on the » list writes once, letting one go where it was writes nothing, and saving an unchanged filter writes nothing.</li>
+<li>Action buttons have a new box, Run on the whole thread: ticked, the button's steps run on every message of the thread, with one Undo and one ask.</li>
+<li>Junk &amp; Block on several senders, domains, or subjects writes the blocks list once, and not at all when every one was already blocked.</li>
+<li>Undo after an action button's Move takes the button's marks back off the moved mail too, so nothing is left behind on disk.</li>
+<li>That same Undo now tells the other open pockets on the account, so they stop showing the marks too.</li>
+<li>Mail tabs are set up once, not twice, when a change brings or takes a tab (faster after a fetch).</li>
+<li>Undo of Junk &amp; Block also takes the block back (Redo makes it again), so the next fetch no longer junks the letter again with no Undo.</li>
+<li>The desk writes its settings and reads the disk less: a folder or file opened into its pocket, Portal from the Holds menu, drops into portals and desk folders, renames and their Undo, picking the Icon Size already ticked, and a column divider click with no drag now write once or not at all.</li>
+<li>An action button ticked to run on the whole thread now says so in its Ask before running question, its tooltips, and its Settings line (&quot;..., on the whole thread&quot;).</li>
+<li>When two accounts hold the same letter, search keeps both accounts' tags, notes, titles, and Topic names, and one account taking its words off no longer takes the other's out of search.</li>
+<li>An action button press that changes nothing on this Mac (only the server's steps, or a tag already on) no longer writes the marks file, tells every pocket, or leaves an Undo of marks.</li>
+<li>Mark as Read on a new-mail banner now reaches a message the pocket holds but hasn't listed yet, so it shows read and the server is told.</li>
+<li>An action button press that does nothing no longer leaves an empty Undo step, so the first Command-Z undoes what came before.</li>
+<li>Settling a desk makes each file bookmark once, not twice.</li>
+<li>Choosing in Settings or a menu what is already set (Match Finder, a pocket's folder, a chooser) no longer rewrites your settings.</li>
+<li>A text file chosen in Settings opens in its one editor, never a second copy.</li>
+<li>A pocket name typed in Settings is kept the way Rename keeps it (spaces trimmed).</li>
+<li>Unused Settings hooks removed.</li>
+<li>Saving mail marks makes its time stamp once, and reading copy names no longer builds a date reader each time.</li>
+<li>The other accounts' unread popup reads each account's marks once per draw instead of three times a line.</li>
+<li>Removing a mail account now takes its tags, notes, and retitles out of search, so they no longer find another account's copy of a shared letter.</li>
+<li>An action button's Importance step is now described in the picker's words (Urgent, Important, Low, Whenever) in Ask before running, tooltips, and Settings.</li>
+<li>An action button's tag now reaches Gmail's labels, Outlook's categories, and the search at once, and its Undo takes it back there too.</li>
+<li>An action button's Move to step now names its mailbox as the picker does (&quot;Café&quot;), not by the server's stored path.</li>
+<li>A broken number in the settings file loads as the nearest valid value instead of resetting every setting.</li>
+<li>A Preview card lays itself out again only when something it shows changes, so previews draw faster.</li>
+<li>A pocket wearing a template draws the icon size, spacing, and label position the template names.</li>
+<li>A popped-out portal keeps its pane tabs after a crash, and an undone removal brings them back.</li>
+<li>A list taken out of its window stops building lines ahead.</li>
+<li>Selected words in a letter stand apart from the page in Dark and on pocket-colour paper; Light sheets keep today's highlight.</li>
+<li>The two back cards of a thread stack stand out from the ground: a pale rim in Dark, a deeper warm edge in Light.</li>
+<li>Hovering a saved filter in Light shades it with the bar's own colour, deepened, instead of a greyed blue.</li>
+<li>Light thread cards over a white backdrop take the pocket's colour so they stand apart from the white.</li>
+<li>A pocket using a set keeps what it drew when that set's template is gone.</li>
+<li>Outlook categories stay on a message when the mail is fetched again, so PocketPost no longer redraws its list twice every half hour.</li>
+<li>A template saved from a pocket that follows All Pockets keeps the scheme and blur it drew, and its menus tick what you see.</li>
+<li>A pocket on its own (PocketSolve, PocketPlanner, or a FileShelf) opens its own Settings with its groups, showing only the rows that apply off the desk.</li>
+<li>A pocket's Look &amp; Feel starts with its Template row, and each Default line names the template's value.</li>
+<li>A portal popped back in, or left out at Quit, brings back the pane tabs of both panes.</li>
+<li>Drives, servers, and other places stay under Locations, apart from Folders, even when a network share is slow to answer.</li>
+<li>A thread's total number reads as big and bold as the unread circle beside it.</li>
+<li>With the blur box off over a picture, PocketPad's writing, line numbers, and notebook rules keep their colour and gain a soft halo so they read.</li>
+<li>Putting on a pocket template no longer changes the list view's icon size.</li>
+<li>Pocket templates have their groundwork: a named set of Look &amp; Feel choices that sits between Default and each pocket.</li>
+<li>A boxed pocket's long name keeps its right margin in a narrow pocket.</li>
+<li>PocketPost's first row sits under its day heading again, and the list makes each row once.</li>
+<li>Settings search finds every word drawn in the Mail panes.</li>
+<li>With cards off, every Flat List row has the same air over its first line as under its last.</li>
+<li>About DeskPockets opens the app menu, the Mac way, and takes you to Settings' About tab. Each popped-out pocket's app has its own About (About PocketPost, About PocketPad).</li>
+<li>A closed thread's sender dots match the open tree's colours in Dark too.</li>
+<li>In a narrow pane at large zoom, a card's marks and its wrapped subject stay inside the card instead of running past its right edge.</li>
+<li>After you type a search and press Return, a bar right under the search field says what you searched for and how many items or threads it found, with a Clear Search button in the pocket's colour. Saved filters show no bar.</li>
+<li>Colours, Light and Dark, are back to those of 0.6.2110 everywhere. In Light, a filter tab under the pointer goes almost the chosen tab's colour, and the cards sit a little darker so they stand out on the list and in Pinned.</li>
+<li>Colourful Bars is off on a fresh desk again, as is Include Tab &amp; Filter Rows. Choices you already saved stay as you set them.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-deskpockets/DeskPockets/releases/download/v0.6.2333/DeskPockets-0.6.2333.dmg" length="55244238" type="application/octet-stream" sparkle:edSignature="4DGibBwAadaUx4COuDIvoqy10f9yKC9pCqjWqBRqTXeHw9CqabdDZ+QBGfoNg89dv8EbRZkRuMxFfLQ7Vp+NAA=="/>
+    </item>
+    <item>
       <title>Version 0.6.2332</title>
       <pubDate>Thu, 24 Dec 2026 19:22:00 -0600</pubDate>
       <sparkle:version>2663</sparkle:version>
